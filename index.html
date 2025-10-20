@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pequeña ¿me perdonas?</title>
+<style>
+  :root{
+    --bg:#0b0b0f;
+    --accent:#d28bff;
+    --muted:#bfb8d6;
+  }
+
+  body{
+    margin:0;
+    font-family:"Inter","Segoe UI",Roboto,sans-serif;
+    background:var(--bg);
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:12px;
+  }
+
+  .container{
+    width:100%;
+    max-width:520px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius:20px;
+    padding:28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5), 0 0 40px rgba(210,139,255,0.05) inset;
+    border:1px solid rgba(210,139,255,0.06);
+    text-align:center;
+  }
+
+  h1{
+    font-size:28px;
+    color:var(--accent);
+    margin:12px 0 6px 0;
+    text-shadow:0 6px 18px rgba(210,139,255,0.08);
+  }
+
+  .small{
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:18px;
+  }
+
+  .buttons{
+    display:flex;
+    gap:14px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .btn{
+    padding:12px 22px;
+    border-radius:14px;
+    border:none;
+    font-weight:600;
+    font-size:15px;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(0,0,0,0.45);
+    transition:transform .15s ease, box-shadow .15s ease;
+    user-select:none;
+  }
+
+  .btn:active{ transform:scale(.98); }
+
+  .yes{
+    background: linear-gradient(90deg, rgba(210,139,255,0.2), rgba(210,139,255,0.12));
+    color:#fff;
+    border:1px solid rgba(210,139,255,0.25);
+    backdrop-filter: blur(6px);
+  }
+
+  .no{
+    background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+    color:var(--accent);
+    border:1px solid rgba(210,139,255,0.09);
+    position:relative;
+  }
+
+  .gif-frame{
+    border: 3px solid rgba(210,139,255,0.25);
+    border-radius:18px;
+    padding:6px;
+    box-shadow:0 6px 18px rgba(210,139,255,0.1);
+    margin-bottom:12px;
+  }
+
+  .final-heart{
+    font-size:40px;
+    color:var(--accent);
+    filter:drop-shadow(0 8px 20px rgba(210,139,255,0.08));
+    animation:pop 800ms ease;
+  }
+
+  @keyframes pop{
+    0%{transform:scale(.6); opacity:0;}
+    60%{transform:scale(1.08); opacity:1;}
+    100%{transform:scale(1); opacity:1;}
+  }
+
+  @media(max-width:480px){
+    .container{padding:16px;}
+    h1{font-size:22px;}
+    .btn{padding:10px 16px; font-size:14px;}
+    .gif-frame{max-width:160px;}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- PANEL 1 -->
+  <div id="panel1" class="panel">
+    <div class="gif-frame">
+      <div class="tenor-gif-embed" data-postid="5859706212459497512" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-5859706212459497512">Bubu Dudu Sseeyall Sticker</a> 
+        from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a>
+      </div>
+    </div>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <h1>Pequeña ¿me perdonas?</h1>
+    <div class="small">Te extraño linda</div>
+    <div class="buttons">
+      <button class="btn yes" id="p1-yes">Sí</button>
+      <button class="btn no" id="p1-no">No</button>
+    </div>
+  </div>
+
+  <!-- PANEL 2 -->
+  <div id="panel2" class="panel" style="display:none">
+    <div class="gif-frame">
+      <div class="tenor-gif-embed" data-postid="14507098823494295764" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/bubu-dudu-sseeyall-bubu-dudu-sad-bubu-dudu-cry-gif-14507098823494295764">Bubu Dudu Sseeyall Sticker</a> 
+        from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a>
+      </div>
+    </div>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <h1>Por favor perdóname</h1>
+    <div class="small">Me hacen falta tus mensajes 😭</div>
+    <div class="buttons">
+      <button class="btn yes" id="p2-yes">Sí</button>
+      <button class="btn no" id="p2-no">No</button>
+    </div>
+  </div>
+
+  <!-- PANEL 3 -->
+  <div id="panel3" class="panel" style="display:none">
+    <div class="gif-frame">
+      <div class="tenor-gif-embed" data-postid="8536958589229728721" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-8536958589229728721">Bubu Dudu Sseeyall Sticker</a> 
+        from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a>
+      </div>
+    </div>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <h1>Porfavorrrr</h1>
+    <div class="small">Solo dame otra oportunidad🥹</div>
+    <div class="buttons" id="stage3" style="position:relative; height:160px; justify-content:center;">
+      <button class="btn yes" id="p3-yes" style="z-index:5;">Sí</button>
+      <button class="btn no" id="p3-no" style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:10;">No</button>
+    </div>
+  </div>
+
+  <!-- PANEL FINAL -->
+  <div id="panelFinal" class="panel" style="display:none">
+    <div class="gif-frame">
+      <div class="tenor-gif-embed" data-postid="11880198396384526796" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/cuddle-cute-bubududukiwi-bubu-dudu-bubu-dudu-hug-gif-11880198396384526796">Cuddle Cute GIF</a> 
+        from <a href="https://tenor.com/search/cuddle-gifs">Cuddle GIFs</a>
+      </div>
+    </div>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <div class="final-heart">💜</div>
+    <h1>Gracias linda por decir que sí</h1>
+    <div class="small">Te quiero pequeña💜 </div>
+  </div>
+</div>
+
+<script>
+  function showPanel(id){
+    ["panel1","panel2","panel3","panelFinal"].forEach(p=>{
+      document.getElementById(p).style.display=(p===id)?"block":"none";
+    });
+  }
+
+  // Panel 1
+  document.getElementById("p1-yes").addEventListener("click",()=>showPanel("panelFinal"));
+  document.getElementById("p1-no").addEventListener("click",()=>showPanel("panel2"));
+
+  // Panel 2
+  document.getElementById("p2-yes").addEventListener("click",()=>showPanel("panelFinal"));
+  document.getElementById("p2-no").addEventListener("click",()=>showPanel("panel3"));
+
+  // Panel 3 YES
+  document.getElementById("p3-yes").addEventListener("click",()=>showPanel("panelFinal"));
+
+  // Botón NO modo difícil
+  // Botón NO modo difícil
+const noBtn = document.getElementById("p3-no");
+const stage = document.getElementById("stage3");
+
+function moveNo(){
+  const rect = stage.getBoundingClientRect();
+  const btnRect = noBtn.getBoundingClientRect();
+  const maxX = rect.width - btnRect.width - 10;
+  const maxY = rect.height - btnRect.height - 10;
+  const left = Math.random()*maxX;
+  const top = Math.random()*maxY;
+  noBtn.style.transition="transform 200ms cubic-bezier(.22,.9,.32,1)";
+  noBtn.style.position="absolute";
+  noBtn.style.left=left+"px";
+  noBtn.style.top=top+"px";
+}
+
+noBtn.addEventListener("mouseenter", moveNo);
+noBtn.addEventListener("click", e=>{ e.preventDefault(); moveNo(); });
+noBtn.addEventListener("touchstart", e=>{ e.preventDefault(); moveNo(); }, {passive:false});
+window.addEventListener("resize", ()=>{ if(document.getElementById("panel3").style.display!=="none"){ moveNo(); } });
+
+</script>
+</body>
+</html>
+
+
